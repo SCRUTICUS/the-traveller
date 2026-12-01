@@ -29,7 +29,8 @@ for (let i = 0; i < normals.length; i++) {
   }
 }
 
-const worlds = {2:'amazon',4:'sahara',6:'canyon',7:'glacier',9:'bamboo',10:'alps'};
+// Decorative panes belong to the sculpture only, never the booking catalogue.
+const worlds = {0:'decorative-aurora',1:'decorative-ocean',2:'amazon',3:'decorative-waterfall',4:'sahara',5:'decorative-volcano',6:'canyon',7:'glacier',8:'decorative-space',9:'bamboo',10:'alps',11:'decorative-desert'};
 const shades = ['#285752','#263b35','#436b41','#315c54','#536441','#345952',
   '#365750','#38645e','#25493e','#386444','#345d56','#334d46'];
 

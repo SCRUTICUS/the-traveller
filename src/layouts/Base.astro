@@ -29,6 +29,12 @@ const title=page==='home' ? 'The Traveller — '+t.label : t.book+' · The Trave
     }
   } catch { /* Explicit language URLs still work if browser storage is disabled. */ }
 </script>
+{page==='home' && <script is:inline>
+  // Every new homepage visit opens on the title, including history restores.
+  history.scrollRestoration='manual';
+  if(location.hash) history.replaceState(history.state,'',location.pathname+location.search);
+  window.scrollTo({top:0,left:0,behavior:'instant'});
+</script>}
 </head><body class={page}>
 <a class="skip" href="#main">{t.skip}</a>
 <header class="top"><div class="top-inner">

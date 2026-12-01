@@ -34,8 +34,8 @@ const featured=['amazon','sahara','canyon'];
   <span class="scene-anchor" id="amazon" aria-hidden="true"></span><span class="scene-anchor" id="sahara" aria-hidden="true"></span><span class="scene-anchor" id="canyon" aria-hidden="true"></span>
 </section>
 <noscript><style is:inline>.expedition{height:auto}.cinema{position:relative}.opening-link{display:none}</style></noscript>
-<section id="experience" class="inside-exp wrap">
-  <div class="experience-picture"><img src={assets('interior.jpg')} loading="lazy" alt={t.steps[1][1]}/></div>
+<section id="experience" class="inside-exp">
+  <div class="experience-picture"><img src={assets('pavilion-square.jpg')} width="1672" height="941" loading="eager" alt={e.pavilionAlt}/></div>
   <div class="inside-copy"><p class="series">{t.experience}</p><h2>{e.inside}</h2><p>{e.intro}</p><a class="outline-action" href={booking}>{e.all}<Icon name="diagonal" size={15}/></a></div>
 </section>
 <section id="locations" class="locations-band"><div class="wrap location-layout"><div><h2>{e.visit}</h2><p>{e.visitText}</p><p class="rates">30 min / €13 <span>·</span> 60 min / €22</p></div><div class="city-list">{cities.map((city,i)=><a href={booking+'?city='+city} aria-label={t.cityLink+' '+t.citiesLabel[i]}>{t.citiesLabel[i]}<Icon name="diagonal" size={22}/></a>)}</div></div></section>
