@@ -45,7 +45,7 @@ const title=page==='home' ? 'The Traveller — '+t.label : t.book+' · The Trave
 <details class="mobile-menu"><summary aria-label={t.menu}><Icon name="menu"/></summary><nav class="dropdown">{t.nav.map((n,i)=><a href={route(lang)+'#'+navIds[i]}>{n}</a>)}<a href={route(lang,'book')}>{t.book}</a></nav></details></div>
 </div></header>
 <slot/>
-<footer><div class="wrap foot-inner"><a class="brand" href={route(lang)}><Mark size={28}/><span>The Traveller</span></a><small>{t.demo}</small><a href={route(lang,'book')}>{t.book} <Icon name="diagonal" size={14}/></a></div></footer>
+{page!=='home' && <footer><div class="wrap foot-inner"><a class="brand" href={route(lang)}><Mark size={28}/><span>The Traveller</span></a><a href={route(lang,'book')}>{t.book} <Icon name="diagonal" size={14}/></a></div></footer>}
 <script>
 const menus = Array.from(document.querySelectorAll('header details'));
 for (const menu of menus) {

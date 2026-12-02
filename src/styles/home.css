@@ -42,11 +42,13 @@ html,body{background:var(--night);color:var(--bone)}
 .inside-copy h2,.locations-band h2{font-size:clamp(44px,5.4vw,90px);margin:12px 0 20px}
 .inside-copy>p:not(.series),.locations-band p{color:var(--pale);max-width:43ch}
 .outline-action{display:inline-flex;align-items:center;gap:15px;border:1px solid #8c9a88;padding:11px 16px;margin-top:22px;font-size:14px}
-.locations-band{position:relative;z-index:2;background:transparent;margin-top:-14svh;padding:24px 0 clamp(56px,6vw,96px);scroll-margin-top:12svh}
-.location-layout{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.locations-band{position:relative;z-index:2;background:transparent;margin-top:-14svh;padding:24px 0 42px;scroll-margin-top:12svh}
+.location-layout{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}
+.locations-band h2{margin-top:0}
 .city-list a{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #546051;padding:12px 0;font-size:clamp(24px,2.5vw,40px);letter-spacing:-.04em}
-.city-list a:hover,.credits a:hover{color:var(--accent)}.rates{margin-top:18px;font-size:13px}.rates span{margin-inline:9px}
-.credits{padding-block:16px;color:#b6c1b0;font-size:12px}.credits summary{width:fit-content;cursor:pointer}.credits a,.book-credits{text-decoration:underline;text-underline-offset:3px}
+.city-list a:first-child{padding-top:0}
+.city-list a:hover,.credits a:hover{color:var(--accent)}.rates{margin-top:24px;font-size:16px}.rates span{margin-inline:9px}
+.credits{padding-block:12px 28px;color:#899589;font-size:12px}.credits summary{width:fit-content;cursor:pointer}.credits a,.book-credits{text-decoration:underline;text-underline-offset:3px}
 .book-main{color:var(--bone)}.book-main h1,.ticket h2,.summary-body h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:-.025em}
 .book-main h1 em{font:inherit;letter-spacing:inherit}
 .book .back,.book-lead,.ticket-section>p,.book-credits{color:#bec7b8}
