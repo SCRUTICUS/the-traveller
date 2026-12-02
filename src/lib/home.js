@@ -59,10 +59,10 @@ function render(){
   style.setProperty('--forest-y',(50-4*ease(0,.22,p))+'%');
   style.setProperty('--sand',sand);style.setProperty('--canyon',canyon);
   style.setProperty('--lift',((1-rise)*110)+'vh');
-  style.setProperty('--object',ease(.22,.29,p));
+  style.setProperty('--object',ease(.22,.29,p)*(1-ease(.94,1,p)));
   if(rise>0)turnShell(chapterAngles[1]*ease(.40,.62,p)+(chapterAngles[2]-chapterAngles[1])*ease(.64,.90,p));
   style.setProperty('--exit',ease(.94,1,p));
-  style.setProperty('--note',ease(.31,.37,p)*(1-Math.sin(Math.PI*sand))*(1-Math.sin(Math.PI*canyon)));
+  style.setProperty('--note',ease(.31,.37,p)*(1-Math.sin(Math.PI*sand))*(1-Math.sin(Math.PI*canyon))*(1-ease(.93,1,p)));
   caption(p<.31?-1:p<.5125?0:p<.7925?1:2);
   opening.inert=intro<.12;
 }
